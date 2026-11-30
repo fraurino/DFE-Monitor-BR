@@ -1,32 +1,32 @@
 {
   "Notas Técnicas": {
     "ok": true,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "total": 326
   },
   "Manuais": {
     "ok": true,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "total": 12
   },
   "Schemas XML": {
     "ok": true,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "total": 134
   },
   "Informes Técnicos": {
     "ok": true,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "total": 51
   },
   "Diversos": {
     "ok": true,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "total": 107
   },
   "Avisos": {
     "ok": false,
-    "consulta": "2026-11-30T20:02:33.635070+00:00",
+    "consulta": "2026-11-30T20:03:36.158499+00:00",
     "erro": "Nenhum documento reconhecido; revisar coletor",
     "ultima_consulta_valida": null
   }
