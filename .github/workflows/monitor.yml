@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['monitor.py','notify.py','requirements.txt','.github/workflows/monitor.yml','docs/index.html']
+    paths: ['monitor.py','providers_expanded.py','notify.py','requirements.txt','.github/workflows/monitor.yml','docs/index.html']
 permissions:
   contents: write
   issues: write
@@ -27,7 +27,7 @@ jobs:
       - name: Runtime dependencies
         run: pip install -r requirements.txt
       - name: Integrity validation
-        run: python -m py_compile monitor.py notify.py
+        run: python -m py_compile monitor.py providers_expanded.py notify.py
       - name: Provider synchronization
         run: python monitor.py
       - name: Repository checkpoint
