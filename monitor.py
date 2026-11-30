@@ -2,6 +2,8 @@ import json, os, re, hashlib, subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.parse import urljoin
+from concurrent.futures import ThreadPoolExecutor
+import providers_expanded as expanded
 import requests
 from bs4 import BeautifulSoup
 BASE='https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo='
@@ -62,18 +64,34 @@ def collect(cat,url):
 def main():
     old=load('documentos.json',{}); history=load('historico.json',[]); status=load('status.json',{})
     now=datetime.now(timezone.utc).isoformat()
-    for cat,url in SOURCES.items():
+    registry={**{k:(v,'legacy',5) for k,v in SOURCES.items()},**expanded.SOURCES}
+    def run(entry):
+        cat,(url,kind,minutes)=entry
+        last=status.get(cat,{}).get('consulta')
+        if last and (datetime.fromisoformat(now)-datetime.fromisoformat(last)).total_seconds()<minutes*60-30:
+            return cat,url,None,None
         try:
-            current=collect(cat,url)
+            return cat,url,collect(cat,url) if kind=='legacy' else expanded.collect(cat,url,kind),None
+        except Exception as exc:
+            return cat,url,None,exc
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results=list(pool.map(run,registry.items()))
+    seen_notices={v.get('id_origem') for k,items in old.items() if k=='Avisos' or k.endswith('— Avisos') for v in items.values()}
+    for cat,url,current,error in results:
+        if current is None and error is None: continue
+        try:
+            if error: raise error
             previous=old.get(cat)
             if previous is not None:
                 for key,item in current.items():
                     if previous.get(key)!=item:
+                        if (cat=='Avisos' or cat.endswith('— Avisos')) and key not in previous and item.get('id_origem') in seen_notices: continue
+                        if cat=='Avisos' or cat.endswith('— Avisos'): seen_notices.add(item.get('id_origem'))
                         event={'data':now,'tipo':'novo' if key not in previous else 'alterado',**item}
                         event['id']=hashlib.sha256(json.dumps(event,sort_keys=True).encode()).hexdigest()
                         history.append(event)
                 # preserve previously observed documents in history; no automatic deletion alert
-            old[cat]={**(previous or {}),**current} if cat=='Avisos' else current
+            old[cat]={**(previous or {}),**current} if cat=='Avisos' or cat in expanded.SOURCES else current
             status[cat]={'ok':True,'consulta':now,'total':len(old[cat]),'url':url,'total_pagina':len(current)}
         except Exception as exc:
             status[cat]={'ok':False,'url':url,'consulta':now,'erro':str(exc),'ultima_consulta_valida':status.get(cat,{}).get('consulta') if status.get(cat,{}).get('ok') else status.get(cat,{}).get('ultima_consulta_valida')}
