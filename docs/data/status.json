@@ -1,44 +1,324 @@
 {
   "Notas Técnicas": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 326,
     "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
     "total_pagina": 326
   },
   "Manuais": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 12,
     "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
     "total_pagina": 12
   },
   "Schemas XML": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 134,
     "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=",
     "total_pagina": 134
   },
   "Informes Técnicos": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 51,
     "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=",
     "total_pagina": 51
   },
   "Diversos": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 107,
     "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=",
     "total_pagina": 107
   },
   "Avisos": {
     "ok": true,
-    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
     "total": 12,
     "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
     "total_pagina": 12
+  },
+  "SVRS Nfe — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Nfe — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 32,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Avisos",
+    "total_pagina": 32
+  },
+  "SVRS Nfce — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Nfce — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 26,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Avisos",
+    "total_pagina": 26
+  },
+  "SVRS Cte — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Cte — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 25,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Avisos",
+    "total_pagina": 25
+  },
+  "SVRS Mdfe — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Mdfe — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 31,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Avisos",
+    "total_pagina": 31
+  },
+  "SVRS Bpe — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Bpe/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Bpe — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 33,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Bpe/Avisos",
+    "total_pagina": 33
+  },
+  "SVRS Nf3e — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Nf3e — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 14,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Avisos",
+    "total_pagina": 14
+  },
+  "SVRS NFCom — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFCom/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS NFCom — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 14,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFCom/Avisos",
+    "total_pagina": 14
+  },
+  "SVRS NFAg — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFAg/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS NFAg — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 13,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFAg/Avisos",
+    "total_pagina": 13
+  },
+  "SVRS NFGas — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFGas/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS NFGas — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 12,
+    "url": "https://dfe-portal.svrs.rs.gov.br/NFGas/Avisos",
+    "total_pagina": 12
+  },
+  "SVRS DCE — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/DCE/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS DCE — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 13,
+    "url": "https://dfe-portal.svrs.rs.gov.br/DCE/Avisos",
+    "total_pagina": 13
+  },
+  "SVRS Nfabi — Documentos": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Documentos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "SVRS Nfabi — Avisos": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 12,
+    "url": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Avisos",
+    "total_pagina": 12
+  },
+  "NFS-e — RTC": {
+    "ok": false,
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "NFS-e — Produção": {
+    "ok": false,
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "NFS-e — Homologação": {
+    "ok": false,
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/documentacao-tecnica-rtc-producao-restrita",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "CFF — Classificação tributária": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/CFF/ClassificacaoTributaria",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Área principal não reconhecida",
+    "ultima_consulta_valida": null
+  },
+  "CFF — Crédito presumido": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/CFF/TabelaCreditoPresumido",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Área principal não reconhecida",
+    "ultima_consulta_valida": null
+  },
+  "CFF — Serviços": {
+    "ok": false,
+    "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Servicos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Área principal não reconhecida",
+    "ultima_consulta_valida": null
+  },
+  "API CFF — indOper": {
+    "ok": false,
+    "url": "https://cff.svrs.rs.gov.br/api/v1/consultas/indOper",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "403 Client Error: Forbidden for url: https://cff.svrs.rs.gov.br/api/v1/consultas/indOper",
+    "ultima_consulta_valida": null
+  },
+  "API CFF — anexos": {
+    "ok": false,
+    "url": "https://cff.svrs.rs.gov.br/api/v1/consultas/anexos",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "403 Client Error: Forbidden for url: https://cff.svrs.rs.gov.br/api/v1/consultas/anexos",
+    "ultima_consulta_valida": null
+  },
+  "Receita Federal — RTC": {
+    "ok": false,
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "Receita Federal — Manuais RTC": {
+    "ok": false,
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "Calendário fiscal — RTC": {
+    "ok": false,
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
+  },
+  "GitHub — calculadora-rtc-regime-regular": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 14,
+    "url": "https://api.github.com/repos/ReceitaFederal/calculadora-rtc-regime-regular/commits?per_page=20",
+    "total_pagina": 14
+  },
+  "GitHub — calculadora-rtc-simples-nacional": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 10,
+    "url": "https://api.github.com/repos/ReceitaFederal/calculadora-rtc-simples-nacional/commits?per_page=20",
+    "total_pagina": 10
+  },
+  "GitHub — calculadora-rtc-gerador-danfse": {
+    "ok": true,
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "total": 3,
+    "url": "https://api.github.com/repos/ReceitaFederal/calculadora-rtc-gerador-danfse/commits?per_page=20",
+    "total_pagina": 3
+  },
+  "CGIBS — Notícias": {
+    "ok": false,
+    "url": "https://www.cgibs.gov.br/noticias",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Nenhum registro reconhecido; validar seletor ou acesso",
+    "ultima_consulta_valida": null
+  },
+  "CONFAZ — Legislação": {
+    "ok": false,
+    "url": "https://www.confaz.fazenda.gov.br/legislacao",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.confaz.fazenda.gov.br', port=443): Max retries exceeded with url: /legislacao (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.confaz.fazenda.gov.br', port=443) at 0x7ad4b8544b90>, 'Connection to www.confaz.fazenda.gov.br timed out. (connect timeout=5)'))",
+    "ultima_consulta_valida": null
+  },
+  "DOU — Pesquisa fiscal": {
+    "ok": false,
+    "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22IBS%22%20%22CBS%22",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "Área principal não reconhecida",
+    "ultima_consulta_valida": null
+  },
+  "SEFAZ MA — Publicações": {
+    "ok": false,
+    "url": "https://www.sefaz.ma.gov.br/",
+    "consulta": "2026-11-30T20:25:48.186295+00:00",
+    "erro": "HTTPSConnectionPool(host='www.sefaz.ma.gov.br', port=443): Read timed out. (read timeout=5)",
+    "ultima_consulta_valida": null
   }
 }
