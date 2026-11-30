@@ -12,10 +12,43 @@ def load(name, default):
     return json.loads(p.read_text(encoding='utf8')) if p.exists() else default
 def save(name,obj):
     (P/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf8')
+def parse_svrs(soup,url):
+    rows={}
+    for article in soup.select('#pagedlistItens article.conteudo-lista__item'):
+        title=article.select_one('.conteudo-lista__item__titulo a[id]')
+        date=article.select_one('time[datetime]')
+        org=article.select_one('.lista-categoria a')
+        if not title or not date or not org:
+            raise ValueError('Estrutura de aviso incompleta')
+        source_id=title['id'].lstrip('#')
+        if not source_id.isdigit():
+            raise ValueError('ID de aviso inválido')
+        key='SVRS-CFF-'+source_id
+        if key in rows:
+            raise ValueError('ID de aviso duplicado')
+        item={'id_origem':source_id,'categoria':'Avisos','tipo_documento':'HTML',
+              'fonte':'SVRS - Conformidade Fácil','orgao':org.get_text(' ',strip=True),
+              'titulo':title.get_text(' ',strip=True),
+              'data_publicacao':datetime.strptime(date['datetime'],'%d/%m/%Y').date().isoformat(),
+              'url':url}
+        article.select_one('header').decompose()
+        for tag in article.select('script,style'):
+            tag.decompose()
+        item['descricao']=' '.join(article.get_text(' ',strip=True).split())
+        if not item['descricao']:
+            raise ValueError('Aviso sem conteúdo')
+        item['hash_conteudo']=hashlib.sha256(json.dumps(item,sort_keys=True,ensure_ascii=False).encode('utf8')).hexdigest()
+        rows[key]=item
+    if not rows:
+        raise ValueError('Nenhum aviso SVRS reconhecido')
+    return rows
+
 def collect(cat,url):
     response=requests.get(url,timeout=40,headers={'User-Agent':'DFE-Monitor-BR/1.0'})
     response.raise_for_status()
     soup=BeautifulSoup(response.content,'html.parser')
+    if cat=='Avisos':
+        return parse_svrs(BeautifulSoup(response.content,'html.parser',from_encoding='utf-8'),url)
     rows={}
     for a in soup.select('a[href]'):
         href=a['href']; title=' '.join(a.stripped_strings)
@@ -40,10 +73,10 @@ def main():
                         event['id']=hashlib.sha256(json.dumps(event,sort_keys=True).encode()).hexdigest()
                         history.append(event)
                 # preserve previously observed documents in history; no automatic deletion alert
-            old[cat]=current
-            status[cat]={'ok':True,'consulta':now,'total':len(current)}
+            old[cat]={**(previous or {}),**current} if cat=='Avisos' else current
+            status[cat]={'ok':True,'consulta':now,'total':len(old[cat]),'url':url,'total_pagina':len(current)}
         except Exception as exc:
-            status[cat]={'ok':False,'consulta':now,'erro':str(exc),'ultima_consulta_valida':status.get(cat,{}).get('consulta') if status.get(cat,{}).get('ok') else status.get(cat,{}).get('ultima_consulta_valida')}
+            status[cat]={'ok':False,'url':url,'consulta':now,'erro':str(exc),'ultima_consulta_valida':status.get(cat,{}).get('consulta') if status.get(cat,{}).get('ok') else status.get(cat,{}).get('ultima_consulta_valida')}
     save('documentos.json',old); save('historico.json',history); save('status.json',status)
     if not any(x['ok'] for x in status.values()): print('Todas as fontes falharam')
 if __name__=='__main__': main()
