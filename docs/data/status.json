@@ -1,33 +1,44 @@
 {
   "Notas Técnicas": {
     "ok": true,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "total": 326
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 326,
+    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY=",
+    "total_pagina": 326
   },
   "Manuais": {
     "ok": true,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "total": 12
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 12,
+    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=ndIjl+iEFdE=",
+    "total_pagina": 12
   },
   "Schemas XML": {
     "ok": true,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "total": 134
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 134,
+    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=BMPFMBoln3w=",
+    "total_pagina": 134
   },
   "Informes Técnicos": {
     "ok": true,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "total": 51
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 51,
+    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=hXzemuyNHW4=",
+    "total_pagina": 51
   },
   "Diversos": {
     "ok": true,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "total": 107
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 107,
+    "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=/NJarYc9nus=",
+    "total_pagina": 107
   },
   "Avisos": {
-    "ok": false,
-    "consulta": "2026-11-30T20:05:54.667718+00:00",
-    "erro": "Nenhum documento reconhecido; revisar coletor",
-    "ultima_consulta_valida": null
+    "ok": true,
+    "consulta": "2026-11-30T20:14:49.463780+00:00",
+    "total": 12,
+    "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+    "total_pagina": 12
   }
 }

@@ -3158,5 +3158,151 @@
       "url": "https://www.nfe.fazenda.gov.br/portal/exibirArquivo.aspx?conteudo=IV9KprPlrrg=",
       "categoria": "Diversos"
     }
+  },
+  "Avisos": {
+    "SVRS-CFF-3022": {
+      "id_origem": "3022",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Comitê Gestor do IBS e Receita Federal do Brasil",
+      "titulo": "AVISO: Alteração em datas de implantação de Notas Técnicas",
+      "data_publicacao": "2026-11-12",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Informamos que as seguintes Notas Técnicas terão suas datas de implantação em produção postergadas de 16-nov PARA 14-DEZ: - NF-e NT 2026.005 v1.00 (Simples Nacional) - NFe NT_2026.006_v1.01_RTC_VinculacaoPagamento - NFe NT_2026.008_v1.00_RTC_ValorLiquidoProduto - NFe NT_2026.008_v1.01_RTC_ValorLiquidoProduto - CTe_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) - BPe_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) - NF3e_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) - NFAg_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) - NFCom_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) - NFGas_Nota_Tecnica_2026_004_v1.01 (ValorLiquidoProduto) Obs.1 : O adiamento das NTs visa conceder maior prazo de testes e identificação de problemas para empresas e administrações tributárias, além de facilitar as implantações pela unificação de datas com outras NTs. Obs.2 : A NT 2026.005 v1.00 (Simples Nacional) de BP-e, de CT-e e de NFCom que previam schemas para 16-nov e Regras de validação para 14-dez, passam a ter schema e regras de validação em 14-dez Obs.3 : A NT 2026.001 v1.00 de NFe ABI já previa data de implantação em produção em 14-dez em sua publicação original (mantida a data de 14-dez). Obs.4 : As NTs 2025.002 v1.50, 2025.002 v1.52, 2025.002 v1.53, 2026.007 v1.00, e 2026.007 v1.10, todas de NF-e, NÃO serão adiadas por não trazerem novidades mas apenas correções de erros, viabilizando a emissão por contribuintes que não conseguiriam emitir sem esses ajustes, como por exemplo os contribuintes exclusivos de IBS/CBS/IS.",
+      "hash_conteudo": "5b3ab5ec35c5834e8171d29d6a5ba8305a3bd015bb38cc507839cd9978b8f646"
+    },
+    "SVRS-CFF-3021": {
+      "id_origem": "3021",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SEFAZ Virtual RS",
+      "titulo": "Validações do Ambiente de Homologação da NT 2026.004",
+      "data_publicacao": "2026-11-09",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Comunicamos que para CTe, BPe, NF3e, NFCom, NFAG e NFGas no ambiente de homologação da SVRS, as regras de validação de alíquotas e de somatório do valor total do DFe (somando IBS e CBS) aceitarão tanto valores de 2026, quanto simulações da aplicação das regras de 2027, permitindo desta forma uma simulação realizada pelas empresas, tanto com as aliquotas, quanto com a regra que exige IBS e CBS no total do documento.",
+      "hash_conteudo": "4f2167bbefaed69363a8bb5747310a272afe810c384fa11fed41f3c62e794101"
+    },
+    "SVRS-CFF-3013": {
+      "id_origem": "3013",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "NT 2026.004 Implantada em Homologação da SVRS",
+      "data_publicacao": "2026-10-19",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Comunicamos que as NTs 2026.004 da RTC que tratam do Valor Liquido sem tributos, entre outras alterações, encontra-se implantada no ambiente de autorização de homologação da SVRS.",
+      "hash_conteudo": "94e40e7c330bc2f6b4c84a5452a2bdd1f03ae3ebb07e97b322ce0d6bba9eef5c"
+    },
+    "SVRS-CFF-3012": {
+      "id_origem": "3012",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "Comunicado! Alteração de data de homologação e produção de Notas Técnicas 2026.004",
+      "data_publicacao": "2026-10-15",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "AVISO! Informamos que as NTs 2026.004 de CTe, BPe, NFCom, NF3e, NFAg e NFGas com data de implantação em homologação em 13-out ficam postergadas para: ATÉ 26/out em homologação, mantendo em 16/nov a data de produção.",
+      "hash_conteudo": "14bb2990294a101f0621c68a46e38f84f569d1edfed7b9a7d556bdca1a9674e5"
+    },
+    "SVRS-CFF-3008": {
+      "id_origem": "3008",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "Comunica alteração de data de homologação e produção de Notas Técnicas publicadas.",
+      "data_publicacao": "2026-10-05",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Informamos que as NTs com data de implantação em homologação em 05-out (NF-e 2025.002 v.1.52, NF-e 2026.007 v.1.10, NF-e 2026.008 v.1.00) ficam postergadas para: 26/out em homologação e 16/nov em produção.",
+      "hash_conteudo": "cb0677c2c38e2ce084e3cac05bacb72843c77b5a033a850cbfbbfcc25c06ca37"
+    },
+    "SVRS-CFF-2982": {
+      "id_origem": "2982",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "CNPJ Alfanumérico: operação normal",
+      "data_publicacao": "2026-07-23",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Informamos que a paralisação programada dos sistemas administrados pelo Serpro, entre o período de 23 a 27 de julho, prevista para viabilizar a implantação do CNPJ Alfanumérico, não afetará a autorização dos Documentos Fiscais Eletrônicos (DFe) relacionados às operações com mercadorias e serviços sujeitas ao ICMS. Os ambientes autorizadores mantidos pelas Secretarias de Fazenda dos Estados e do Distrito Federal permanecerão disponíveis durante todo o período da intervenção, garantindo a continuidade da autorização dos documentos fiscais eletrônicos, entre eles: • Nota Fiscal Eletrônica (NF-e); • Nota Fiscal de Consumidor Eletrônica (NFC-e); • Conhecimento de Transporte Eletrônico (CT-e); • Manifesto Eletrônico de Documentos Fiscais (MDF-e); • Bilhete de Passagem Eletrônico (BP-e); • Nota Fiscal de Energia Elétrica Eletrônica (NF3e); • Nota Fiscal Fatura de Serviços de Comunicação Eletrônica (NFCom); e • demais Documentos Fiscais Eletrônicos administrados pelas Secretarias de Fazenda. Dessa forma, contribuintes, empresas desenvolvedoras de software, emissores de documentos fiscais e demais usuários podem manter suas operações normalmente durante o período de implantação do CNPJ Alfanumérico.",
+      "hash_conteudo": "74523a20fa6ff20c061b4995af0b7fa90e1df0062cd7d9a1f90a098a1a2e8b2d"
+    },
+    "SVRS-CFF-2978": {
+      "id_origem": "2978",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SEFAZ Virtual RS",
+      "titulo": "ATENÇÃO: CNPJ de Teste para Alfanumérico (Novidade: Adicionados NFe e e NFCe)",
+      "data_publicacao": "2026-05-29",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "O ambiente de HOMOLOGAÇÃO da SVRS para CTe, CTe OS, GTVe, BPe, BPe TM, BPe TA, MDFe, NF3e, NFCom, NFAGg, NFGas, NFe e NFCe está disponibilizando para que seja utilizado nos testes das empresas de emissão de CNPJ Alfanumético o CNPJ PC3D315K000193 associado a Inscrição Estadual 0018001360 da SEFAZ RS (criada exclusivamente para testes). Desta forma as empresas emissoras destes documentos conseguem verificar regras de validação relevantes para Destinatário, Recebedor, Expeidor, Remetente, Comprador e Tomador para estes Documentos acima relacionados. IMPORTANTE: Os testes de NFe e NFCe também já estão liberados nos ambiente de Homologação",
+      "hash_conteudo": "69c80d2737b7e19f0358b789e5594efddce6c6ea7d218e4fb3239fb9e7165ea9"
+    },
+    "SVRS-CFF-2974": {
+      "id_origem": "2974",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SVRS",
+      "titulo": "Implantação no ambiente de produção da versão 1.13 da NT da Reforma Tributária",
+      "data_publicacao": "2026-03-03",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Comunicamos que foi implantada a versão 1.13 das NTs 2025.001 que tratam da reforma tributária para os documentos CTe, BPe, NF3e e NFCom. O fato mais relevante desta NT é a regra de validação que obrigado o preenchimento do campo vTotDFe toda vez que existir informação de IBSCBS no DFe. RV : A tag de Total do Documento Fiscal Eletrônico deverá ser informada (tag: vTotDFe) sempre que existir informação no grupo IBSCBS (grupo: imp\\IBSCBS) Status: 360 Mensagem: Rejeição: Total do DFe de preenchimento obrigatório Pedimos a máxima atenção a esta regra porque ela resulta em rejeição do documento fiscal eletrônico.",
+      "hash_conteudo": "79822e71e550a16d79fed52495b32aac4f46b3a53d098c090fb17bf14bf6d5dd"
+    },
+    "SVRS-CFF-2973": {
+      "id_origem": "2973",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "Atualização das Notas Técnicas 2026.001",
+      "data_publicacao": "2026-03-02",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Publicadas Notas Técnicas de Atualização sobre informações de Split Payment nos documentos NFCom, NF3e, NFAg, NFGas, CTe e BPe, esclarecendo que não há exigência de preenchimento ou uso dos campos de split payment, em 2026, no ambiente de produção das empresas. Ou seja, os campos mencionados nas Notas Técnicas têm, apenas, caráter preparatório e visam permitir que os sistemas das administrações tributárias, emissores de documentos fiscais e demais atores envolvidos possam planejar, desenvolver e testar, com a devida antecedência, as adaptações necessárias, nas tendo caráter regulatório. Datas sobre a obrigatoriedade em produção, serão definidas através de instrumentos regulatórios a serem publicados conjuntamente pelo CGIBS e RFB.",
+      "hash_conteudo": "f2b8a38b621cf7abef673542698eaab393c296d88206142a412fc255865cf724"
+    },
+    "SVRS-CFF-2960": {
+      "id_origem": "2960",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SEFAZ Virtual RS",
+      "titulo": "Melhoria na Consulta do CCC",
+      "data_publicacao": "2025-10-28",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Informamos que a consulta CCC agora disponibiliza a informação de quais documentos fiscais eletrônicos um contribuinte está habilitado a emitir na sua Unidade Federada. Essa informação facilita bastante as empresas que buscam compreender porque receberam uma rejeição 203 - Emissor não habilitado no sistema de autorização e podem assim procurar sua unidade federada para verificar seu credenciamento. Lembrando que a consulta pública do CCC exige login com Gov.Br e tem como filtro obrigatório CNPJ ou Incrição estadual.",
+      "hash_conteudo": "ea6548e2d61983acc1ae795ee56374523285e1e0d33d2012396870b699c7b73e"
+    },
+    "SVRS-CFF-2958": {
+      "id_origem": "2958",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SEFAZ Virtual RS",
+      "titulo": "Aviso: Adoção do gov.br para as principais consultas do Portal DFe",
+      "data_publicacao": "2025-10-10",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Algumas consultas do portal dos documentos fiscais eletrônicos da SVRS sempre operaram com login da plataforma gov.br, outras exigem certificado digital e a maioria das consultas mais simples utilizam a solução de Recaptcha para evitar o uso de acessos massivos e automatizados. O Recaptcha é um mecanismo que busca identificar que uma transação está sendo realizada por um humano e não por uma rotina de computar que faz acesso de consultas em massa, normalmente com o objetivo de formar data Lake e criar copias de bancos de dados públicos. Observa-se, no entanto, que a evolução das Inteligências Artificiais e a disseminação de rotinas anti-Recaptcha na internet, esse mecanismo tem perdido sua finalidade de impedir que áreas sensíveis dos sistemas fiquem expostos. O Portal DFe tem por objetivo atender contribuintes emitentes e destinatários de documentos fiscais eletrônicos, também serve como canal de comunicação dos materiais técnicos e evolutivos dos documentos fiscais eletrônicos no Brasil. Esse serviço não é destinado a interação máquina-máquina, isso significa, que nenhuma das consultas disponibilizadas tem requisito atender esse perfil de uso e até por esse motivo possui os seus 3 mecanismos de autenticação: Recaptcha, gov.br e certificado digital. Não é pelo fato de o Recaptcha ser quebrável que torna o ato de quebrá-lo uma prática tolerada pela política de segurança do portal e por esse motivo optou-se em substituir o uso desse recurso pelo login gov.br. De agora em diante todas as consultas serão realizadas via certificado digital (para serviços de pessoas jurídicas) e gov.br para consultas realizadas por pessoas físicas. A plataforma gov.br do governo federal é padrão ouro em segurança e utilizada por inúmeros serviços prestados ao cidadão no âmbito das 3 esferas de governo, não é intenção desse recurso obter dados ou invadir a privacidade do usuário, pelo contrário, essa ferramenta ajuda a proteger a integridade dos dados e garante maior segurança nas transações do portal. O usuário poderá logar no portal uma vez e acessar diversos serviços sem precisar logar novamente por um período. Em breve implementaremos mecanismos que verificam se o uso das consultas, mesmo logadas, é compatível com o acesso realizado por um ser humano, e implantaremos controle de quotas de acesso por períodos para garantir que não está ocorrendo uso indevido de usuários e senhas da plataforma gov.br; Quanto a necessidades específicas de acesso a consultas massivas, é importante lembrar que o ENCAT e a SVRS disponibilizam acessos via WebServices, mais adequados a consultas realizadas por máquinas, um exemplo de um serviço dessa natureza é o serviço consulta Cadastro que faz parte da documentação da Nota Fiscal Eletrônica e pode ser acessado via certificado digital sem restrição de uso.",
+      "hash_conteudo": "eab8341421419c99c692741eaa997fd5291b910d82d47e0ca81c834ab4e41cbe"
+    },
+    "SVRS-CFF-2955": {
+      "id_origem": "2955",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "Coordenação Técnica do ENCAT",
+      "titulo": "IMPORTANTE: Atualização nas Documentações dos DFe v1.10",
+      "data_publicacao": "2025-09-30",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
+      "hash_conteudo": "be03a40cd70c2ad7342bd4926e29c3f960aea5ea070b99b060eb0cfd4c8a4cb8"
+    }
   }
 }
