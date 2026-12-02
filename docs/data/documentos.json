@@ -5771,5 +5771,389 @@
       "data_publicacao": "2026-10-13",
       "id_origem": "56716f005a4ab3c0477890ad6eea91d49ab3097c"
     }
+  },
+  "NFS-e — RTC": {
+    "8c0d1801e703cdbd5f3a510956dacfbb09fec296f04b0cfa6f4984011afd73e7": {
+      "titulo": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "a96ce71b8752e31440276a833a5d7fc06d149ca598a8dbfdb0c60cf25cd928b8": {
+      "titulo": "Nota Técnica 010 SE/CGNFS-e nº 010 versão 1.00",
+      "url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "48213c3aa6815463454c02a1bb1ad26c4a5c2c4a6bddbedf43e045870aadac59": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.01 (01/10/2026)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "49d561dbe72a37ab9118b737fa4774fad4922f750cf711627dac24101b7d0183": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.01 - NT009 v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-01-nt009.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "de3532eee9f0e6e95746f613501b60fa0da2ffb3c13e3ab657b8f00c6ee14817": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_v1.03.00 - NT009 v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "0cf2389f3f6ab137280ba9a0fa6b42328b542bf44a2ec0fc08a05846ad3df45c": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 008",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20260714-v1-02.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "1c097d7af90b98ae4c7c43d151f261947c2d1a602e789d6b7e59245b64205e4c": {
+      "titulo": "Anexo VIII versão 1.01.00 - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "c615ec4c73060ffafecc26418acd32176cf293bf90f2e4333830604fa1a196a1": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 007",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-007-se-cgnfse-v1-0.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "ad15cbf39784608b4ce9fc621d851f83622298905a1e27e8eb1a3130f6398dcb": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.03.00 – NT007",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-03-00-2013-nt007.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "b974c73c67632900112d439df71c9bcd427590fb504731460e7bb7bfb91f0676": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_V1.01.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-01-00.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "ec698879e623bf0817199eb1bcacf4c269c34d2f2a4b2577a59091cfaf1e2128": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 006",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-006-se-cgnfse-leiaute-nfse-via.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "850e4a14c8cd783103342d73f9cb1b58e814aa8e4207e36c1c2c47f9dc933ca1": {
+      "titulo": "AnexoVIII versão 1.00.00 - Correlação entre Item de Serviço, NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-01-00.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "01dec9be9e9340b02a894b320b7e9b3aa332ab5aa44074cea121234a3980c48a": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 005",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-005-se-cgnfse-novo-layout-rtc.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "9a5fe6123c7254b16bc05f11b8492485f63cd861809aaff578ffdbdd73504547": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.02.01 - NT005",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-02-00.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "829a58b251df195d92031f3f0986760298d021f1859076fd4332b08ddd6e6deb": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "0fc5da0913a3aad62b586eceb6ea65056abaac3afd70010d7c11562919fd5a86": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.03 - NT004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexovi-leiautesrn_rtc_ibscbs-v1-01-03-nt004.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "260494c69b0e9728e2285a9599918787a925e687c1323a53fd9158c0d5e9db3a": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_V1.00.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-00-00.xlsx",
+      "categoria": "NFS-e — RTC"
+    },
+    "1de10f2a5a8055fcabdf678728880728b83054ec52a313a26b670a3827c0ea3b": {
+      "titulo": "Esquemas XSD - AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.03 - NT004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nfse-esquemas_xsd-rtc-v1-00-20251210.zip",
+      "categoria": "NFS-e — RTC"
+    },
+    "7e8b4a6c0abd7c1e50ac0bfeea0481e3ea569a172a823052284e9ceb98207448": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 003",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-003-1-2-se-cgnfse-novo-layout-rtc.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "b7d6e62cba74b335432e1f3a6a4035a126fa5537fcc2a4d828b8f0d2c8d767cd": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 002",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-se-cgnfs-e-no-002-de-28-de-fevereiro-de-2025",
+      "categoria": "NFS-e — RTC"
+    },
+    "9fbe49230dd8ffe5325ca9033b31fec416fbf198efe2c7ca2af4620623434af3": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 001",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf",
+      "categoria": "NFS-e — RTC"
+    }
+  },
+  "NFS-e — Produção": {
+    "3c5627097c71c6f232c853b07be60cd2b487f41cf800ca86a050e12e73552c78": {
+      "titulo": "Guia do Emissor Público Nacional Web",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-ern-v1.3-20261031.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "ef656203bd6c979eb6d90966d58d9e3ad83a372b5b20449b5a9f1f6e57983d00": {
+      "titulo": "Guia do Painel Administrativo Municipal",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.2-20251001.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "aa1cc90e59b3a5db5d811ac982e21a0d8039cb1afaa242ea28546e686bd8c795": {
+      "titulo": "API - Manual de Contribuintes - Emissor Público",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-emissor-publico-api-snnfse-v1.0-20250317.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "09c68adec77e86127f0896ee194cbdd614339a8007afeb4d2be41a0d12a861f3": {
+      "titulo": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN - versão 1.1",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "847057322901aa796f146cce09861cc91b3d2428fe66855a0a3dc37729f5670d": {
+      "titulo": "API - Manual de Contribuintes - Emissor Público Nacional - Emissão por Decisão Administrativa ou Judicial",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-emissor-publico-api-emissao-decisao-administrativa-judicial-v1.0-20260126.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "01c01b4da936d364b7525b36fcf15591edd63422be933cd9e7deb586fb1b0296": {
+      "titulo": "API - Manual de Municípios - ADN (Compartilhamento)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-api-adn-snnfse-v2.0-20251125.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "25593a89f5971a6c5ba02a04b63e31bf2bb2ef3dedb1b1bba66a1bc897f7747f": {
+      "titulo": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-cnc-api-snnfse-v1.0-20250325.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "edbb51eeb015b16b1aa5ade0732b584f77ab690320977269abffbb290ff61351": {
+      "titulo": "API - Manual de Municípios - Emissor Público",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-emissor-publico-api-snnfse-v1.0-20250317.pdf",
+      "categoria": "NFS-e — Produção"
+    },
+    "fd1699c7b82b0093394348f120c05e5bc201234a424f89aead706e34f3ba11dc": {
+      "titulo": "NFSe-ESQUEMAS_XSD-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip",
+      "categoria": "NFS-e — Produção"
+    },
+    "401b70948f8e6bc6333e7aae43174cd74b4d9f28ae142db77bd0433ef09fd8a7": {
+      "titulo": "ANEXO_A-MUNICIPIO_IBGE-PAISES_ISO2-v1.00-SNNFSe",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-a-municipio-ibge-paises-iso2-snnfse-v1.00-20251210.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "4ce2654950138275e863a896acf48bb4b347095baa5c1c4380c63943baf13cf4": {
+      "titulo": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "14bbcf33ff854521a039233531da2fa04a6941fe623146bdd21efecf9063d3dd": {
+      "titulo": "ANEXO_C-INDOP_IBSCBS-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-c-indop-ibscbs-snnfse-v1.01.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "c84bf851e0bc0ad95936af8195ea052d66671d694eb58c273ead18e944d85952": {
+      "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.01-20260209.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "9498320a17d5cfbfb19e4778cdd83f4e13a982d7a53a2113868b6d05b39b94f2": {
+      "titulo": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.01-20260122.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "694e874b8dd9ffb9f24d27c46c1cbd4dc331ebad0d7c60d8df9f04905513329f": {
+      "titulo": "ANEXO_III-CNC-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-iii-cnc-snnfse-v1.00-20251216.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "459ba1574e67000a2e164f4e4930801a9e304771a0873a995bda61da64d319fa": {
+      "titulo": "ANEXO_IV-ADN-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-iv-adn-snnfse-v1.00-20251216.xlsx",
+      "categoria": "NFS-e — Produção"
+    },
+    "19a1524fe28242c9a7815d6b6025c4a9d7afae1187d702242c1d5197694beaa4": {
+      "titulo": "ANEXO_V-PAINEL_ADM_MUNICIPAL-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-v-painel-adm-municipal-snnfse-v1.00-20251216.xlsx",
+      "categoria": "NFS-e — Produção"
+    }
+  },
+  "NFS-e — Homologação": {
+    "88173d2f5f33a71f4f6ae2fbda94c9d3c2dc25628695b6dbd6b9952c4df826da": {
+      "titulo": "Guia para Utilização do Módulo de Apuração Nacional",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/guia-utilizacao-do-man-v1-00-08abr2026.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "853d114feaf1cc26e9e1a8c3f6ba0b49ac5b90b4aa765f9b5b907b28bafcda0c": {
+      "titulo": "Guia do Emissor Público Nacional Web (com formulário IBS/CBS) versão 1.4 20261124",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-guia-emissor-publico-nacional-web-snnfse-ern-v1-4-20261124.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "bd7e82385c7f57586a38ef6388487353ac95088d94ba6b008c9ae0d9afc37270": {
+      "titulo": "Guia do Painel Administrativo Municipal versão 1.4 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-guia-painel-administrativo-municipal-snnfse-v1-4-20261123.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "b5ce91e608dab38f1dd7e26477e5f4ff8e1faea62df2fd7521e70a93d0019518": {
+      "titulo": "Manual dos Municípios API ADN versão 2.1 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-manual-municipios-apis-adn-snnfse-v2-1-20261123.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "9fa83009cdac647e96a2260e44365f82f3bb489f35fb61b90edc032723e7dfa2": {
+      "titulo": "Manual dos Municípios API Emissor Público versão 1.2 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-manual-municipios-emissor-publico-api-snnfse-v1-2-20261123.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "48213c3aa6815463454c02a1bb1ad26c4a5c2c4a6bddbedf43e045870aadac59": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-009-se-cgnfs-e-v-1-01.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "d12f66ba17d5d6ba97d6c9b5f5c9b173213ca5508d6ab2e77ccf89a51b7e3e20": {
+      "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.01 20261124",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-01-20261124.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "73d0fde50af0755ea001f5382375f1a0ede97b8a2edcfa8b657d139d5b0e57dc": {
+      "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.01 20261020",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-01-20261020.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "c3efa6d21ff35a09da1dd95ae39f546de1dba583e59c87ed1a068bd73b5d9fd3": {
+      "titulo": "Anexo B NBS2 Lista de Serviços Nacional SNNFSe Produção Restrita versão 1.01 20260122",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_b-nbs2-lista_servico_nacional-snnfse-prodrest-v1-01-20260122.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "6324c606c138dd99007f2d37908204536aa7f1eca60339c00a83f6d620b682c0": {
+      "titulo": "Anexo C IndOp IBSCBS SNNFSe Produção Restrita versão 1.01 20260122",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_c-indop_ibscbs-snnfse-prodrest-v1-01-20260122.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "0fae520a9d919d62b55b099f21a1c98265f521a3635817a307768fe6930822fe": {
+      "titulo": "Esquemas XSD Produção Restrita 20261124",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261124.zip",
+      "categoria": "NFS-e — Homologação"
+    }
+  },
+  "Receita Federal — RTC": {
+    "e3650725594fa7aca6d3945b95e60f20bf7d8beaf0c6d1534acda5ebaf727f0d": {
+      "titulo": "Reforma de Fato",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/reforma-de-fato",
+      "categoria": "Receita Federal — RTC"
+    },
+    "050357449519fa3b42b2fbd1475c5daa19c5f04cc586c0c16e766de5868df517": {
+      "titulo": "Orientações",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria",
+      "categoria": "Receita Federal — RTC"
+    },
+    "ddd1b263be7dac56dd6f31321dad271483bf122a9bdeb9c82732e640177cbfb6": {
+      "titulo": "Apresentações",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/apresentacoes/reforma-tributaria-do-consumo",
+      "categoria": "Receita Federal — RTC"
+    },
+    "3804281a7964eee621da322651604652b586fd26615455d8f6010512c207edc4": {
+      "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027",
+      "categoria": "Receita Federal — RTC"
+    },
+    "88e5aef05f8e2533e6e06fd6ffa54784767cc5013c6753ec3ec483bcd368103f": {
+      "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE)  e expansão do atendimento ao Produtor Rural  (PRPF)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+      "categoria": "Receita Federal — RTC"
+    },
+    "3531a9387842a910e4f6ad9097f8f3d31d171326eb8b29e47692b75d7cf783c4": {
+      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios",
+      "categoria": "Receita Federal — RTC"
+    },
+    "d43ebb391c0838d28a950a028d61a722ef1e0c1771291a404a3e19d2bc9137b1": {
+      "titulo": "Mais notícias da Reforma Tributária…",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/ultimas-noticias/noticias",
+      "categoria": "Receita Federal — RTC"
+    },
+    "217b829c1e1aee49e89955d5e49c52c8793af34d4c9e2634aad22dd521b22a62": {
+      "titulo": "Painel da Reforma Tributária do Consumo Painel (dashboard) da Reforma Tributária do Consumo",
+      "url": "https://app.powerbi.com/view?r=eyJrIjoiNzg5MDA4M2UtYWZiZC00Y2U5LTkzYjctNTc4MzBkYTU0ZDhkIiwidCI6IjZmNDlhYTQzLTgyMmEtNGMyMC05NjcwLWRiNzcwMGJmMWViMCJ9",
+      "categoria": "Receita Federal — RTC"
+    },
+    "922fd9fb03f4ef9ce2c30a5b98a142505c2d002d7dbe1e9aaf60b3d4671dd239": {
+      "titulo": "Podcasts Reforma de Fato Informação segura para apoiar empresas, profissionais da contabilidade e contribuintes na transição para as novas regras da Reforma Tributária do Consumo.",
+      "url": "https://www.youtube.com/playlist?list=PLCTkk2c-nQhY",
+      "categoria": "Receita Federal — RTC"
+    },
+    "ea4bba2afa6050a39f2af844d5eb5d9c1b04c4cd99d8ac74aea0f43bdef5ae4f": {
+      "titulo": "Legislação Principais Marcos Regulatórios, Atos Conjuntos e Atos Técnicos Conjuntos",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/legislacao",
+      "categoria": "Receita Federal — RTC"
+    },
+    "889a25c8b6bf432e0a62a79c398a583a1a5ababbff01ae9bf0c11a81a0881013": {
+      "titulo": "Documentos Fiscais Saiba mais sobre a atualização de documentos fiscais para a Reforma Tributária.",
+      "url": "https://www.gov.br/sped/pt-br/assuntos/documentos-fiscais",
+      "categoria": "Receita Federal — RTC"
+    },
+    "e0e35fa297f8dd54d42d65f2e455db9d79c148615a8b620b85a7fc6b0b72ab24": {
+      "titulo": "Entenda a Reforma O que muda? Modernização, simplificação e alinhamento às melhores práticas internacionais.",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda",
+      "categoria": "Receita Federal — RTC"
+    },
+    "71334259b688ab6596222447b0625f4141ebda5ccca4af65e5362e5d06e059e5": {
+      "titulo": "Sobre o Piloto da CBS O projeto piloto tem como objetivo testar e aprimorar os sistemas e processos relativos à Contribuição sobre Bens e Serviços (CBS)",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/piloto",
+      "categoria": "Receita Federal — RTC"
+    }
+  },
+  "Receita Federal — Manuais RTC": {
+    "296fff68cd09ab7f04755722ff2ad519a613bc5c9746ddd75caa69e7cf4da886": {
+      "titulo": "Compartilhe por LinkedIn",
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo&title=Manuais%20da%20Reforma%20Tribut%C3%A1ria%20do%20Consumo",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "6cb87192017b72c5e4e3fbb5a3b08236230e7b6d13c369336fc1d7deee26b819": {
+      "titulo": "Compartilhe por WhatsApp",
+      "url": "https://api.whatsapp.com/send?text=https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "0e449620b5474cc117cb20f1df40d79020fdbdbd188f91f9e28f02771c368a71": {
+      "titulo": "Manual Plataforma da CBS (maio 2026)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual-plataforma-cbs-21-maio-2026-07h40.pdf/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "429087887d69af0369abf1b011a11953e742000efe10526d5550d15e1cba8abf": {
+      "titulo": "Manual Piloto Reforma Tributária do Consumo (versão 3 - maio26)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/glossario-rtc-versao-iii-maio-de-2026.pdf/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "fdc246116b925d5b53e97c11cec4cbea4f080e75a1be79ceb596387aa0e17108": {
+      "titulo": "Primeiros Passos Módulo Apuração Assistida - 1",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/primeiros-passos-modulo-apuracao-assistida-numero-1/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "0b98303a9baf34c5f449a0bf8daeab7202e8febbe5431297ba400332b900b4e8": {
+      "titulo": "Primeiros Passos Módulo Apuração Assistida - 2",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/primeiros-passos-modulo-apuracao-assistida-2/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "98fd94536c27f86a65dfd5acd073f71279f2116320237375d38bf84f514bdcad": {
+      "titulo": "Comunicado sobre o Ambiente de Produção Beta (versão 1 - dezembro25)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/comunicado-sobre-o-ambiente-de-producao-beta-versao-1-dezembro25/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "6a0fbe89de2e0ef7d0bb560e2790d50dad30d2ea925183c7751255f5ed71e125": {
+      "titulo": "Documento XML NFe (novembro25)",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/20251114-documento-xml-nfe.txt/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "bd06199e6b2fb97a9000ad878fd3fddee081507451958a1529a6425175159297": {
+      "titulo": "Manual de Serviços da RTC",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual-servicos-rtc.pdf/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "71fad9c669018721f94f3612732a7ccc4cc4722cc31b2a30b6243379022c6b41": {
+      "titulo": "Manual - Escolha Regime IBS e CBS no Simples Nacional",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual-escolha-regime-ibs-e-cbs-no-simples-nacional",
+      "categoria": "Receita Federal — Manuais RTC"
+    },
+    "3ba7dff23a349e1a097ddcd4004d08886443b8062dc73e65c633189b2e63cf1e": {
+      "titulo": "Manual da Opção pelo  Regime Específico do IBS e  da CBS – Sociedades  Cooperativas",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/manuais/reforma-tributaria-do-consumo/manual_cooperativas.pdf/view",
+      "categoria": "Receita Federal — Manuais RTC"
+    }
+  },
+  "Calendário fiscal — RTC": {
+    "snapshot": {
+      "titulo": "Calendário fiscal — RTC",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma",
+      "categoria": "Calendário fiscal — RTC",
+      "hash_conteudo": "60940d6585d3c169b4b72dd98c6fa05654873624ef01b0756a69c9ba1324d036",
+      "descricao": "Info Cronograma dos documentos fiscais eletrônicos Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência Publicado em 18/09/2026 15h48 Atualizado em 19/11/2026 17h15 Reforma Tributária do Consumo Cronograma dos documentos fiscais eletrônicos Consulte os prazos de emissão de documentos fiscais eletrônicos e de entrega da DeRE, além das informações sobre os leiautes. Cronograma do Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026, com as alterações do Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026. Encontre a data e o documento Selecione uma data para consultar os documentos, as operações e as declarações abrangidas. Como ler o cronograma: as datas das seções indicam o início da obrigatoriedade ou o prazo da primeira entrega, conforme o caso. A coluna de leiautes informa a situação da documentação técnica. Para obrigações de emissão, observe a data do fato gerador e as regras aplicáveis ao seu enquadramento. Os prazos do Simples Nacional estão indicados nas seções de janeiro e março de 2027. Início da obrigatoriedade 3 de agosto de 2026 10 itens Documento / declaração Operações abrangidas Publicação do leiaute BP-e Bilhete de Passagem Eletrônico Operações abrangidas Passageiros, exceto transporte aéreo, urbano, semiurbano e metropolitano. Publicação do leiaute Publicado Informação de 31/07/2026 CT-e Conhecimento de Transporte Eletrônico Operações abrangidas Cargas em transporte intermunicipal e interestadual. Publicação do leiaute Publicado Informação de 31/07/2026 CT-e OS Conhecimento de Transporte Eletrônico para Outros Serviços Operações abrangidas Transporte de pessoas por agências de viagem ou transportadoras; transporte de valores e excesso de bagagem. Publicação do leiaute Publicado Informação de 31/07/2026 DC-e Declaração de Conteúdo Eletrônica Operações abrangidas Transporte de bens para os quais não se exige outro documento fiscal. Publicação do leiaute Publicado Informação de 31/07/2026 GTV-e Guia de Transporte de Valores Eletrônica Operações abrangidas Valores em transporte intermunicipal e interestadual. Publicação do leiaute Publicado Informação de 31/07/2026 MDF-e Manifesto Eletrônico de Documentos Fiscais Operações abrangidas Controle do transporte de cargas: reúne os documentos da operação ou do transporte próprio. Publicação do leiaute Publicado Informação de 31/07/2026 NF3e Nota Fiscal de Energia Elétrica Eletrônica Operações abrangidas Energia elétrica fornecida ao consumidor. Publicação do leiaute Publicado Informação de 31/07/2026 NF-e Nota Fiscal Eletrônica Operações abrangidas Bens materiais e outros fornecimentos específicos. Publicação do leiaute Publicado Informação de 31/07/2026 NFC-e Nota Fiscal de Consumidor Eletrônica Operações abrangidas Bens fornecidos no comércio varejista. Publicação do leiaute Publicado Informação de 31/07/2026 NFS-e Via Nota Fiscal de Serviço Eletrônica de Exploração de Via Operações abrangidas Pedágio cobrado pela utilização de vias. Publicação do leiaute Publicado Informação de 31/07/2026 Início da obrigatoriedade 1º de outubro de 2026 4 itens Documento / declaração Operações abrangidas Publicação do leiaute NFS-e Nota Fiscal de Serviços Eletrônica — exceto serviços específicos Operações abrangidas Serviços em geral sujeitos ao ISS, sem obrigatoriedade específica. Publicação do leiaute Publicado Informação de 31/07/2026 NFCom Nota Fiscal Fatura de Serviços de Comunicação Eletrônica Operações abrangidas Serviços de comunicação. Publicação do leiaute Publicado Informação de 31/07/2026 DIR Declaração de Importação de Remessa Operações abrangidas Registro da entrada de encomendas internacionais. Publicação do leiaute Publicado Ato Técnico Conjunto nº 12/2026 (PDF) DeRE · 1ª fase Declaração de Regimes Específicos Operações abrangidas Eventos de tabela dos contribuintes. Publicação do leiaute Publicado Informação de 31/07/2026 Início da obrigatoriedade 1º de dezembro de 2026 1 item Documento / declaração Operações abrangidas Publicação do leiaute NF-e · Não contribuinte do ICMS Nota Fiscal Eletrônica, modelo 55 Operações abrangidas Fornecimentos sujeitos ao IBS e à CBS, movimentações de bens materiais ou devoluções de operações por sujeito passivo do IBS e da CBS não contribuinte do ICMS (art. 1º, § 4º, do Ato Conjunto nº 4/2026). Publicação do leiaute Consultar documentação Atos Técnicos Conjuntos Prazo da primeira entrega 15 de dezembro de 2026 As entregas seguintes destes eventos vencem no dia 15 do mês seguinte ao período de apuração. 1 item Documento / declaração Operações abrangidas Publicação do leiaute DeRE · Eventos periódicos mensais Declaração de Regimes Específicos Operações abrangidas Primeira entrega referente a novembro de 2026 para os eventos D-1101, D-1106, D-2101, D-1198 e D-1199. Publicação do leiaute Publicado Documentação técnica da DeRE Início da obrigatoriedade 1º de janeiro de 2027 11 itens Documento / declaração Operações abrangidas Publicação do leiaute NFS-e · Bens imateriais Nota Fiscal de Serviços Eletrônica Operações abrangidas Fornecimentos de bens imateriais fora da lista de serviços da Lei Complementar nº 116/2003 e não sujeitos ao ICMS, inclusive os abrangidos pelas imunidades do art. 150, VI, alíneas \"d\" e \"e\", da Constituição Federal. Publicação do leiaute Publicado NFS-e · Demais fornecimentos Nota Fiscal de Serviços Eletrônica Operações abrangidas Fornecimentos de serviços não enquadrados nas alíneas \"a\" a \"g\" do inciso III do art. 1º do Ato Conjunto nº 4/2026. Publicação do leiaute Publicado NFS-e · Condomínios Receitas de condomínio edilício Operações abrangidas Cobrança de taxas e demais valores condominiais, além de outras receitas do condomínio. Publicação do leiaute Publicado NFS-e · Locações e arrendamentos Nota Fiscal de Serviços Eletrônica Operações abrangidas Locações de bens móveis; locações, cessões onerosas e arrendamentos de bens imóveis, ressalvadas as hipóteses da alínea \"d\" do inciso III do art. 1º do Ato Conjunto nº 4/2026. Publicação do leiaute Publicado NFGas Nota Fiscal Eletrônica do Gás, modelo 76 Operações abrangidas Gás canalizado distribuído ao consumidor. Publicação do leiaute Publicado NFAg Nota Fiscal de Água e Saneamento Eletrônica, modelo 75 Operações abrangidas Abastecimento de água e esgotamento sanitário. Publicação do leiaute Publicado NFS-e · Simples Nacional Hipóteses das alíneas \"d\" a \"h\" Operações abrangidas Para optantes pelo Simples Nacional, aplica-se às hipóteses das alíneas \"d\" a \"h\" do inciso III do art. 1º do Ato Conjunto nº 4/2026. Publicação do leiaute Publicado Orientações do Portal da NFS-e DeRE · Eventos periódicos transacionais Declaração de Regimes Específicos Operações abrangidas Eventos D-2201, D-2202, D-2211, D-2221, D-2231, D-2241, D-2242, D-2251, D-2252, D-3201 e D-4201. Publicação do leiaute Publicado Documentação técnica da DeRE Duimp Declaração Única de Importação Operações abrangidas Registro e controle eletrônico das operações de importação. Publicação do leiaute Publicado Ato Técnico Conjunto nº 11/2026 (PDF) NF-e · Importação Nota Fiscal Eletrônica na Importação Operações abrangidas Documento do importador para nacionalização e registro de entrada de produtos estrangeiros. Publicação do leiaute Publicado Informação de 31/07/2026 NF-e · Combustíveis Nota Fiscal Eletrônica — Tributação Monofásica Operações abrangidas Fornecimentos de combustíveis sujeitos à tributação monofásica. Publicação do leiaute Publicado Informação de 31/07/2026 Prazo da primeira entrega 15 de fevereiro de 2027 As entregas seguintes destes eventos vencem no dia 15 do mês seguinte ao período de apuração. 1 item Documento / declaração Operações abrangidas Publicação do leiaute DeRE · Eventos periódicos mensais Declaração de Regimes Específicos Operações abrangidas Primeira entrega referente a janeiro de 2027 para os eventos D-1121 (deduções utilizadas na apuração) e D-2102 (identificação de cotistas de fundos de investimento). Publicação do leiaute Consultar documentação Documentação técnica da DeRE Início da obrigatoriedade 1º de março de 2027 7 itens Documento / declaração Operações abrangidas Publicação do leiaute BP-e · Transporte semiurbano ou metropolitano Bilhete de Passagem Eletrônico, modelo 63 Operações abrangidas Transporte semiurbano ou metropolitano de passageiros. Publicação do leiaute Publicado BP-e · Transporte aéreo Bilhete de Passagem Eletrônico, modelo 63 Operações abrangidas Transporte aéreo de passageiros. Publicação do leiaute Publicado NFS-e · Subitem 16.01 Nota Fiscal de Serviços Eletrônica Operações abrangidas Serviços também sujeitos ao ISS enquadrados no subitem 16.01 da lista anexa à Lei Complementar nº 116/2003. Publicação do leiaute Publicado NFS-e · Subitens 1.03, 1.05 e 1.09 Nota Fiscal de Serviços Eletrônica Operações abrangidas Serviços também sujeitos ao ISS enquadrados nos subitens 1.03, 1.05 e 1.09 da lista anexa à Lei Complementar nº 116/2003. Publicação do leiaute Publicado NFS-e · Plataformas digitais Nota Fiscal de Serviços Eletrônica Operações abrangidas Serviços promovidos pelas plataformas digitais de que trata o art. 22, § 1º, da Lei Complementar nº 214/2025 e serviços por elas intermediados nas hipóteses dos §§ 12 a 14 do mesmo artigo. Publicação do leiaute Não publicado NF-e ABI Nota Fiscal Eletrônica de Alienação de Bens Imóveis, modelo 77 Operações abrangidas Alienação de imóveis. Publicação do leiaute Publicado Notas técnicas da NF-e ABI Simples Nacional · Demais hipóteses NF-e, NFC-e, CT-e, NFS-e e demais documentos abrangidos Operações abrangidas Para optantes pelo Simples Nacional, aplica-se às demais hipóteses do art. 1º do Ato Conjunto nº 4/2026, observado o § 1º desse artigo. Publicação do leiaute Consultar documentação Leiautes por documento Ambientes de emissão e conformidade Disponibilização dos ambientes Para saber quando os ambientes de teste e produção estarão disponíveis, consulte as notas técnicas e os avisos do portal de cada documento. As datas de disponibilização podem ser diferentes das datas de obrigatoriedade. Programa de conformidade de 2026 O Programa Nacional de Conformidade Tributária (PNCT) para 2026 foi regulamentado pelo Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026 (PDF) . Consulte os critérios de enquadramento e as garantias previstas no ato. Referências: Ato Conjunto RFB/CGIBS nº 4/2026 (PDF) e Ato Conjunto RFB/CGIBS nº 7/2026 (PDF) . Consultar a comunicação original de 31/07/2026 Consultar os Atos Técnicos Conjuntos Voltar ao início das orientações Compartilhe: Compartilhe por Facebook Compartilhe por Twitter Compartilhe por LinkedIn Compartilhe por WhatsApp link para Copiar para área de transferência"
+    }
   }
 }
