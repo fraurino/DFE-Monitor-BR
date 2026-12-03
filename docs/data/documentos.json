@@ -5877,6 +5877,16 @@
       "titulo": "Nota Técnica SE/CGNFS-e nº 001",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf",
       "categoria": "NFS-e — RTC"
+    },
+    "fb8e07a44e8c49c6bb93fcd52be98ac1d58a2d6f48fe3c013a125f1a83392536": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+      "categoria": "NFS-e — RTC"
+    },
+    "fb6783bd64d324edbc58d447baf821849a104e4f1c2b06d116203a050af372fb": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.02 - NT009 v1.02",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx",
+      "categoria": "NFS-e — RTC"
     }
   },
   "NFS-e — Produção": {
@@ -6087,6 +6097,16 @@
     "71334259b688ab6596222447b0625f4141ebda5ccca4af65e5362e5d06e059e5": {
       "titulo": "Sobre o Piloto da CBS O projeto piloto tem como objetivo testar e aprimorar os sistemas e processos relativos à Contribuição sobre Bens e Serviços (CBS)",
       "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/piloto",
+      "categoria": "Receita Federal — RTC"
+    },
+    "80cf7ea58fba1d7d2456c6e4ae22aa380f5732d6f131c75c8fb4ea981db7f623": {
+      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+      "categoria": "Receita Federal — RTC"
+    },
+    "23408ad4446fa04b8e85de8dc4656f69c9d50803d7b93c1418bfccde8c36dc2f": {
+      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
       "categoria": "Receita Federal — RTC"
     }
   },

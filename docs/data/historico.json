@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "data": "2026-12-03T09:05:57.928870+00:00",
+    "tipo": "novo",
+    "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+    "categoria": "NFS-e — RTC",
+    "id": "10cb4b7f15652defdc8c1ca77cd24aeaab47c599cba231f41b880118faa1ae19"
+  },
+  {
+    "data": "2026-12-03T09:05:57.928870+00:00",
+    "tipo": "novo",
+    "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.02 - NT009 v1.02",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx",
+    "categoria": "NFS-e — RTC",
+    "id": "97fe3acd2e0dd915819c858382d1fc0ea32692e196b927fc5cd9ea5db2ad279a"
+  },
+  {
+    "data": "2026-12-03T09:05:57.928870+00:00",
+    "tipo": "novo",
+    "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria",
+    "categoria": "Receita Federal — RTC",
+    "id": "799e7fb42059508bd9791d5d85e8bfb11357db745ad67b3c97529cc28e834de6"
+  },
+  {
+    "data": "2026-12-03T09:05:57.928870+00:00",
+    "tipo": "novo",
+    "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+    "categoria": "Receita Federal — RTC",
+    "id": "417169a35ace302bf805b64e8604e835e8e05e06fe539bac9c2c8cbf70189803"
+  }
+]
