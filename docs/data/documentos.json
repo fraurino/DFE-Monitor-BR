@@ -3303,6 +3303,18 @@
       "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
       "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
       "hash_conteudo": "be03a40cd70c2ad7342bd4926e29c3f960aea5ea070b99b060eb0cfd4c8a4cb8"
+    },
+    "SVRS-CFF-3023": {
+      "id_origem": "3023",
+      "categoria": "Avisos",
+      "tipo_documento": "HTML",
+      "fonte": "SVRS - Conformidade Fácil",
+      "orgao": "SEFAZ Virtual RS",
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "data_publicacao": "2026-12-04",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "hash_conteudo": "173bd82efc2b461cc7feb79e497f3178bc974701c697c76904e6eb0fa645d124"
     }
   },
   "SVRS Nfe — Avisos": {
@@ -3625,6 +3637,16 @@
       "descricao": "Publicada a versão 1.00 da NT 2019.001, que divulga novas regras de validação e atualiza regras existentes da NF-e/NFC-e versão 4.0, com os seguintes objetivos: · Dificultar utilização de código de segurança fraco · Melhorar o controle de documentos referenciados e da identificação do destinatário · Descrever benefícios fiscais e informações da tributação do ICMS com mais precisão · Criação de valor máximo para a base de cálculo do ICMS, por unidade federada · Melhor gerenciamento de informações sobre o destinatário, tanto no serviço de autorização de NF-e quanto no serviço de registro de EPEC",
       "data_publicacao": "2019-04-30",
       "hash_conteudo": "195f6360fb606c5ee17daefc4585f03b117f99320ec8e3f9bb6310c46341d35d"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Avisos",
+      "categoria": "SVRS Nfe — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Nfce — Avisos": {
@@ -3887,6 +3909,16 @@
       "descricao": "Publicada a versão 1.00 da\r\nNT 2019.001, que divulga novas regras de validação e atualiza regras existentes\r\nda NF-e/NFC-e versão 4.0, com os seguintes objetivos: · Dificultar utilização de código de segurança\r\nfraco · Melhorar o controle de documentos referenciados\r\ne da identificação do destinatário · Descrever benefícios fiscais e informações da\r\ntributação do ICMS com mais precisão · Criação de valor máximo para a base de cálculo\r\ndo ICMS, por unidade federada · Melhor gerenciamento de informações sobre o\r\ndestinatário, tanto no serviço de autorização de NF-e quanto no serviço de\r\nregistro de EPEC",
       "data_publicacao": "2019-04-30",
       "hash_conteudo": "936779fbfcc541cd1a7ce21a0796c528545f6a78c109a24c27e2883cf634de8b"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Nfce/Avisos",
+      "categoria": "SVRS Nfce — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Cte — Avisos": {
@@ -4139,6 +4171,16 @@
       "descricao": "A partir da NT 02.2018 podem ser prestadas as informações da empresa responsável técnica pelo software emissor do CT-e e CT-e OS diretamento no XML do documento. Fale com seu desenvolvedor e peça para que esses dados sejam fornecidos.",
       "data_publicacao": "2018-10-18",
       "hash_conteudo": "1f932c263ff78a04c7cd5426978bcfe76cd6b4e526da82fda1f3deb5e0419fc6"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Cte/Avisos",
+      "categoria": "SVRS Cte — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Mdfe — Avisos": {
@@ -4451,6 +4493,16 @@
       "descricao": "O pacote de schemas foi atualizado para correção do preenchimento do CNPJ da seguradora.\r\nA correção já foi implantada em homologação e produção",
       "data_publicacao": "2017-03-02",
       "hash_conteudo": "7f295dd631289602152eb99255a800cb186d447f95166b8f7ad48d0733db6e8d"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Mdfe/Avisos",
+      "categoria": "SVRS Mdfe — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Bpe — Avisos": {
@@ -4783,6 +4835,16 @@
       "descricao": "O Manual de Orientações do Contribuinte versão 1.00a e seu respectivo pacote de Schemas está disponível para download neste portal. A documentação técnica é fundamental para que os desenvolvedores e empresas de TIC possam construir a integração com o ambiente de autorização do BP-e.",
       "data_publicacao": "2017-07-13",
       "hash_conteudo": "eb5b2c0da8b55498c13b4867912f60a8a2d8640fac8b1bb24ac08da015070a20"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Bpe/Avisos",
+      "categoria": "SVRS Bpe — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Nf3e — Avisos": {
@@ -4925,6 +4987,16 @@
       "descricao": "Comunicamos que o validador de Layout XML da NF3e já está disponível no portal da SVRS. Através dessa ferramenta é possível verificar qualquer XML do projeto, seja da própria NF3e, como dos demais serviços: Status, Consulta Situação, etc. O validador avalia também a assinatura digital do XML, indicando possíveis falhas.",
       "data_publicacao": "2019-04-15",
       "hash_conteudo": "8cceac56ecc8c3072fabf939bce5b2b2ad8d268348eb345a51f1317ba9b50cf7"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Nf3e/Avisos",
+      "categoria": "SVRS Nf3e — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS NFCom — Avisos": {
@@ -5067,6 +5139,16 @@
       "descricao": "Foi identificada uma inconsistência na Regra de Validação G78 da NFCOM. A redação correta que não gera conflitos com outras regras deve ser a seguinte: Se Tipo de Faturamento = 0 (Normal) (tag: tpFat) e tipo da NFCom DIFERENTE de 4 (NFCom de Ajuste): - O grupo de fatura deverá estar preenchido (grupo: gFat) Exceção: Essa regra não deverá ser aplicada quando informados o indicador de pré-pago do grupo ide (tag: indPrePago) ou o indicador de Cessão de Meios de Rede do grupo ide (tag: indCessaoMeiosRede) A alteração deverá compor futura Nota Técnica da NFCom.",
       "data_publicacao": "2023-05-04",
       "hash_conteudo": "c672278355b7fa97d0b71066e8112c6e43729dedc1dd6396e3108c3418131d08"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFCom/Avisos",
+      "categoria": "SVRS NFCom — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS NFAg — Avisos": {
@@ -5199,6 +5281,16 @@
       "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
       "data_publicacao": "2025-09-30",
       "hash_conteudo": "1f92491ea6fc90e52561b5049e0bee610476801d1afaef11a4dab7725c3fcaff"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFAg/Avisos",
+      "categoria": "SVRS NFAg — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS NFGas — Avisos": {
@@ -5321,6 +5413,16 @@
       "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
       "data_publicacao": "2025-09-30",
       "hash_conteudo": "1f92491ea6fc90e52561b5049e0bee610476801d1afaef11a4dab7725c3fcaff"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFGas/Avisos",
+      "categoria": "SVRS NFGas — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS DCE — Avisos": {
@@ -5453,6 +5555,16 @@
       "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
       "data_publicacao": "2025-09-30",
       "hash_conteudo": "1f92491ea6fc90e52561b5049e0bee610476801d1afaef11a4dab7725c3fcaff"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/DCE/Avisos",
+      "categoria": "SVRS DCE — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "SVRS Nfabi — Avisos": {
@@ -5575,6 +5687,16 @@
       "descricao": "Avisos importantes para os contribuintes, foi disponibilizada a versão 1.10 das NTs: Atualizadas NT´s 2025.001 da RTC para CTe, BPe, NF3e, NFCom, NFAg e BPeTA Atualizadas as tabelas em excel de CST, cClassTrib e Crédito Presumido Atualizadas as tabelas de CST, cClassTrib e Crédito Presumido OnLine no Conformidade Fácil PRINCIPAIS Alterações de Schema para ESTES DOCUMENTOS : Excluidos os grupos de crédito presumido Criado indicador de doação Criado grupo de informações do estorno de crédito (preencher conforme cClassTrib) IMPORTANTE: Alterações nas datas de implantação. Homologação : v1.10 deverá ser atualizada com schemas e RV´s até 20/10 (conforme capacidade de cada autorizador em efetuar as alterações) Produção : Os SCHEMAS da RTC serão disponibilizados em PRODUÇÃO no dia: 20/10/2025 Não ocorrerá troca de schemas no dia 06/10. Regra de validação que exige preenchimento do grupo IBS e CBS passa para implementação Futura (sem data definida) nos dois AMBIENTES . Caso o grupo IBS/CBS seja informado em qualquer um dos ambientes, TODAS AS REGRAS DE VALIDAÇÂO da NT 2025.001 serão aplicadas. *Em produção terá efeito a partir de 20/10 com a liberação do schema",
       "data_publicacao": "2025-09-30",
       "hash_conteudo": "1f92491ea6fc90e52561b5049e0bee610476801d1afaef11a4dab7725c3fcaff"
+    },
+    "SVRS-3023": {
+      "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Nfabi/Avisos",
+      "categoria": "SVRS Nfabi — Avisos",
+      "id_origem": "3023",
+      "orgao": "SEFAZ Virtual RS",
+      "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+      "data_publicacao": "2026-12-04",
+      "hash_conteudo": "cfdb892205fcb6845addc518522746153d7b1e847566db32167367948e0e8130"
     }
   },
   "GitHub — calculadora-rtc-regime-regular": {

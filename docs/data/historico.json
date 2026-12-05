@@ -62,5 +62,20 @@
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
     "categoria": "Receita Federal — RTC",
     "id": "7c9d308d045dec8d265fe7b2571d5642f52da261dcc017c6d1c03353d3cb063c"
+  },
+  {
+    "data": "2026-12-05T04:13:12.513810+00:00",
+    "tipo": "novo",
+    "id_origem": "3023",
+    "categoria": "Avisos",
+    "tipo_documento": "HTML",
+    "fonte": "SVRS - Conformidade Fácil",
+    "orgao": "SEFAZ Virtual RS",
+    "titulo": "Implantada NT 2026.004 1.02 e 2026.005_SN 1.01 em HMLE",
+    "data_publicacao": "2026-12-04",
+    "url": "https://dfe-portal.svrs.rs.gov.br/CFF/Avisos",
+    "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
+    "hash_conteudo": "173bd82efc2b461cc7feb79e497f3178bc974701c697c76904e6eb0fa645d124",
+    "id": "fc775716316612e9e63daf6354faa434eb254b3f387f45f764fd227b45ce5e8b"
   }
 ]
