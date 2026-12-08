@@ -6153,6 +6153,31 @@
       "titulo": "Esquemas XSD Produção Restrita 20261124",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261124.zip",
       "categoria": "NFS-e — Homologação"
+    },
+    "fb8e07a44e8c49c6bb93fcd52be98ac1d58a2d6f48fe3c013a125f1a83392536": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+      "categoria": "NFS-e — Homologação"
+    },
+    "180ea585c4e2a924cf523eb89bd54a0363000d7131069ee5129cc6e953074ce2": {
+      "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "503549863e98cd7d11cdb14b1e63f797f969d304a3846f1c538077230e69ba94": {
+      "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "de3532eee9f0e6e95746f613501b60fa0da2ffb3c13e3ab657b8f00c6ee14817": {
+      "titulo": "Anexo VII IndOp IBSCBS versão 1.03.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "8166aebe0dd0f36121e04259afc1c7f8e10c42bb6f25e63c2290d8845b44a1f6": {
+      "titulo": "Esquemas XSD Produção Restrita 20261208",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip",
+      "categoria": "NFS-e — Homologação"
     }
   },
   "Receita Federal — RTC": {

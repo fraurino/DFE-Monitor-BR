@@ -77,5 +77,45 @@
     "descricao": "Mantendo nosso compromisso de implantar as NTs o mais breve possível para que as empresas tenham condições de testarem suas aplicações, encontram-se atualizados os ambientes de homologação da SVRS para CTe, BPe, NF3e, NFCom, NFAg e NFGas com as definições atualizadas ontem em publicação das versões 1.02 da NT 2026.004 e 1.01 da NT 2026.005 Simples Nacional para os documentos citados acima. O visualizador de schemas também encontra-se atualizado na opçõao ambiente de homologação. A data de produção das referidas NTs é a que conta na publicação para 14dez.",
     "hash_conteudo": "173bd82efc2b461cc7feb79e497f3178bc974701c697c76904e6eb0fa645d124",
     "id": "fc775716316612e9e63daf6354faa434eb254b3f387f45f764fd227b45ce5e8b"
+  },
+  {
+    "data": "2026-12-08T20:55:56.332572+00:00",
+    "tipo": "novo",
+    "titulo": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf",
+    "categoria": "NFS-e — Homologação",
+    "id": "14a708b0c7dbe0c69d80cd40abc0d7256162c9f74da6c5eeec3e2fdcd4c53424"
+  },
+  {
+    "data": "2026-12-08T20:55:56.332572+00:00",
+    "tipo": "novo",
+    "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261208",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261208.xlsx",
+    "categoria": "NFS-e — Homologação",
+    "id": "bb80f7c16cc31ed3e9844b8d9d8427947a9dee7eb0b41c8d05d5486f0ff4c394"
+  },
+  {
+    "data": "2026-12-08T20:55:56.332572+00:00",
+    "tipo": "novo",
+    "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx",
+    "categoria": "NFS-e — Homologação",
+    "id": "a728387e7d92d6b005e16a40eb0926e732980920306bcd56a86505cc8c919fdd"
+  },
+  {
+    "data": "2026-12-08T20:55:56.332572+00:00",
+    "tipo": "novo",
+    "titulo": "Anexo VII IndOp IBSCBS versão 1.03.00",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx",
+    "categoria": "NFS-e — Homologação",
+    "id": "00bc89e738a2ff866f387f8521adce6deafc1151c8e97fcd27c0b2f4712c7925"
+  },
+  {
+    "data": "2026-12-08T20:55:56.332572+00:00",
+    "tipo": "novo",
+    "titulo": "Esquemas XSD Produção Restrita 20261208",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip",
+    "categoria": "NFS-e — Homologação",
+    "id": "86f5dd54ae05d1aa4a463c7e9f5c7d712f7a86d4c85b5acc2c880491b7f4ea56"
   }
 ]
