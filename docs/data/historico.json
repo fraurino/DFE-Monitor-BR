@@ -141,5 +141,21 @@
     "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx",
     "categoria": "NFS-e — Produção",
     "id": "6689276d4a0b975a5b4501c949e4cc30b1237d665728e0c03723aee1d00a1017"
+  },
+  {
+    "data": "2026-12-09T19:24:30.364291+00:00",
+    "tipo": "novo",
+    "titulo": "Guia do Emissor Público Nacional Web",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-emissor-publico-nacional-web-snnfse-erv-v1.4-20261208.pdf",
+    "categoria": "NFS-e — Produção",
+    "id": "494ddf5c4b91edc6a66fa1c63ed5875e5571ed51a9d1e80aa0b88b77ec76b5f1"
+  },
+  {
+    "data": "2026-12-09T19:24:30.364291+00:00",
+    "tipo": "novo",
+    "titulo": "Guia do Painel Administrativo Municipal",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/guia-painel-administrativo-municipal-snnfse-v1.4-20261208.pdf",
+    "categoria": "NFS-e — Produção",
+    "id": "3da49bc49475e7bc26346117174160d6001f6894ab3f2192cdecdc9e246e7196"
   }
 ]
