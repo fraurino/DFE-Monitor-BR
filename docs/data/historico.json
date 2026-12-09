@@ -117,5 +117,29 @@
     "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip",
     "categoria": "NFS-e — Homologação",
     "id": "86f5dd54ae05d1aa4a463c7e9f5c7d712f7a86d4c85b5acc2c880491b7f4ea56"
+  },
+  {
+    "data": "2026-12-09T05:31:37.171315+00:00",
+    "tipo": "novo",
+    "titulo": "NFSe-ESQUEMAS_XSD-v1.02",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.02-20261208.zip",
+    "categoria": "NFS-e — Produção",
+    "id": "a25846ec80e82bfc232cbecf69e66de3073e7bf07681d0d32efc33ea203eaa65"
+  },
+  {
+    "data": "2026-12-09T05:31:37.171315+00:00",
+    "tipo": "novo",
+    "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.02-20261208.xlsx",
+    "categoria": "NFS-e — Produção",
+    "id": "1c43b5b1292a001495a03b9e1c57049782bb1004e10ccd8b747ab96bfa75b6d5"
+  },
+  {
+    "data": "2026-12-09T05:31:37.171315+00:00",
+    "tipo": "novo",
+    "titulo": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.02",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.02-20261208.xlsx",
+    "categoria": "NFS-e — Produção",
+    "id": "6689276d4a0b975a5b4501c949e4cc30b1237d665728e0c03723aee1d00a1017"
   }
 ]
