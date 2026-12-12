@@ -181,5 +181,21 @@
     "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
     "categoria": "NFS-e — RTC",
     "id": "b4d3b953b7d9052b9676a3db7728a281878d6e4b4b6b9b7f3947631f89b5aba3"
+  },
+  {
+    "data": "2026-12-12T09:26:23.659259+00:00",
+    "tipo": "novo",
+    "titulo": "Liberadas novas APIs para Apuração de CBS",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+    "categoria": "Receita Federal — RTC",
+    "id": "0a3d8ba2df06bade159954e812ce27233b62f3d7c76b1952e548c96c0b84e77e"
+  },
+  {
+    "data": "2026-12-12T09:26:23.659259+00:00",
+    "tipo": "novo",
+    "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+    "categoria": "Receita Federal — RTC",
+    "id": "c822d8006dfc4b01452f3e213675f0743bd64c849e390af5c67ee048aa5aff6a"
   }
 ]
