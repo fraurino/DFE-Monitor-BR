@@ -6014,6 +6014,111 @@
       "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf",
       "categoria": "NFS-e — RTC"
+    },
+    "1b6046c447bbad5a46448cea9f60bf0adcee7786c632443600956930c7038e10": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.3 (02/12/2026)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-v1-03.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "d3a51abc8bea6167859635f641363d472a58a06da4b49e82ef107558a694d8e9": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 versão 1.02 (23/10/2026)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "0595063b47ecc56c724605309a435f3ce56c483ee429242206d35d5ef308944a": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-v1.04.02 - NT009 v1.02",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-04-02-nt009.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "01a39bb384c5aadeff21d6f6a35fca6a71dca0649364e3a21898431e15db9a51": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_v1.03.00 - NT009 v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "b4c2585b61c79dda79a39ba5763e27863f911c3b0820b9be5bd599a9529ffb3a": {
+      "titulo": "Anexo VIII versão 1.02.00 (26/10/2026) - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexo_viii-tabela-correlacao-v01-02-00-20261026.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "54d9a8a2786448cdcb5bad84f7d1db9b77f05256a3f1a6b434685b6da860779a": {
+      "titulo": "Nota Técnica 010 SE/CGNFS-e nº 010 versão 1.00",
+      "url": "https://www.gov.br/nfse/pt-br/nfs-e-via/documentacao-tecnica/notas-tecnicas/nt-010-se-cgnfse-leiaute-nfse-via-v-1.00.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "97d060cbf18e7af8a7b4c41cee9573aa88f906240c41041a02030660223e6355": {
+      "titulo": "Anexo VIII versão 1.01.00 - Correlação entre Item de Serv., NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-00-00.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "8c57434d57f076add1f4a351517d5fc75a95e4e3938961be5b1b682b4177f737": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 007",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-007-se-cgnfse-v1-0.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "40aa4e9c8ec59d0820a407d20add541c020dd2ecad3a85e1584df04655387fcf": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.03.00 – NT007",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-03-00-2013-nt007.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "bac29c56728397e0391038e4ea61e110b2af05f9c778281a6588399c9ef1d196": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_V1.01.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-01-00.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "ce82ddfafd855bb1940e1b442a6d79479bd3fe2153519384c94a00a09887da63": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 006",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-006-se-cgnfse-leiaute-nfse-via.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "c5c1f0a910df2057b72f6bbbb52b7732d49b1cb0c2c41ba3e6fb44a2f979b6c5": {
+      "titulo": "AnexoVIII versão 1.00.00 - Correlação entre Item de Serviço, NBS, cClassTrib e cIndOp (AnexoVII)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexoviii-correlacaoitemnbsindopcclasstrib_ibscbs_v1-01-00.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "c1e5ddfd88d851935fe2acbcaf28968ecac498e4796e6527d43ae083a7ae9038": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 005",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-005-se-cgnfse-novo-layout-rtc.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "7c6e4d20c1ddba2fe8c91a42d4da08054b5666f2b48881a312a2a624b762e5ed": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.02.01 - NT005",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovi-leiautesrn_rtc_ibscbs-v1-02-00.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "b5fa09e4a2bdc54e8d758f84e16d5be0936ae9f26ae35daba010b0f441bce6d0": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nt-004-se-cgnfse-novo-layout-rtc-v2-00-20251210.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "c0a21700c9eccdc99c5ed49a928f0fd1e104a9dc929f11173537bc61f7dbb107": {
+      "titulo": "AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.03 - NT004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexovi-leiautesrn_rtc_ibscbs-v1-01-03-nt004.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "197027a34e1c807dfc5f1f3b63df7f19757c966edeaa00c6bbdd1336779d1c5b": {
+      "titulo": "AnexoVII-IndOp_IBSCBS_V1.00.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-00-00.xlsx/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "527e9fd78b51e838d81696ac114e64bf84ebed3854c7e0c544a17a173cfd2e6d": {
+      "titulo": "Esquemas XSD - AnexoVI-LeiautesRN_RTC_IBSCBS-V1.01.03 - NT004",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/nfse-esquemas_xsd-rtc-v1-00-20251210.zip/@@download/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "0916f394e2ef6add9993415cfcac6477122f2a159289f49f63219dd505eb2186": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 003",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-003-1-2-se-cgnfse-novo-layout-rtc.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "0b88fa7e38a0ec133b9219f7c449d7ebc3da4c877de170339381f68549445a47": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 002",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-se-cgnfs-e-no-002-de-28-de-fevereiro-de-2025/@@display-file/file",
+      "categoria": "NFS-e — RTC"
+    },
+    "aaa97ef40ef866da5bbc02b5617a81ec799257c5c28cd7855b6072def2aaed9a": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 001",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nota-tecnica-001-se-cgnfse-novo-layout-rtc.pdf/@@display-file/file",
+      "categoria": "NFS-e — RTC"
     }
   },
   "NFS-e — Produção": {
@@ -6131,6 +6236,81 @@
       "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.02",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo_i-sefin_adn-dps_nfse-snnfse-v1-02-20261210.xlsx",
       "categoria": "NFS-e — Produção"
+    },
+    "7b11c2dc4720a3c6e42702957d55ae44bf16c65f8ca39147bfeb362d68c98ead": {
+      "titulo": "NFSe-ESQUEMAS_XSD-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/esquemas-xsd-v1.01-20260209.zip/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "d8694f269376773b63698746232905f16271ca063add27db472e8f0e435f28da": {
+      "titulo": "ANEXO_I-SEFIN_ADN-DPS_NFSe-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-i-sefin-adn-dps-nfse-snnfse-v1.01-20260209.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "71cee93b40f257181f4afc958fedd90feceb6b616c37c323d6ee6af484ae27a7": {
+      "titulo": "ANEXO_II-SEFIN_ADN-PEDREGEVT_EVT-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-ii-sefin-adn-pedregevt-evt-snnfse-v1.01-20260122.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "729fb7ca20be1cff3f599080828ab0b010910bc2ccef930bedb1fa02adb0632a": {
+      "titulo": "API - Manual de Contribuintes - Emissor Público",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-emissor-publico-api-snnfse-v1.0-20250317.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "acfd27fedcf6c0947930ca983fa3f72932599f371c53b5efef3e27ee238db239": {
+      "titulo": "API - Manual de Contribuintes - Guia de Utilização das APIs do ADN - versão 1.1",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-api-adn-snnfse-v1-1-20261103.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "9546e6017ae8b2504b47c8a08591ba5e0ebe1a57b82f3c5573f6c969365e639c": {
+      "titulo": "API - Manual de Contribuintes - Emissor Público Nacional - Emissão por Decisão Administrativa ou Judicial",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-contribuintes-emissor-publico-api-emissao-decisao-administrativa-judicial-v1.0-20260126.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "b43b7c92d78a421483d29946c94b7eb8afc95ad60e3884fbf3d55059123e01aa": {
+      "titulo": "API - Manual de Municípios - ADN (Compartilhamento)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-api-adn-snnfse-v2.0-20251125.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "5c01b907335da173c40da6c4ef7d68ce95d4462c4499c6786da238cb5b5132d4": {
+      "titulo": "API - Manual de Municípios - CNC (Cadastro Nacional de Contribuintes)",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-cnc-api-snnfse-v1.0-20250325.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "b89c496b04da2ed68b000170ee563b935ebd2421b5198d8155d9b97a157b7181": {
+      "titulo": "API - Manual de Municípios - Emissor Público",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/manual-municipios-emissor-publico-api-snnfse-v1.0-20250317.pdf/@@display-file/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "e6e019431c1ca3f92ba6673ba17a4a5fe17115dc6732988fcd3f64ce8aa0d9b5": {
+      "titulo": "ANEXO_A-MUNICIPIO_IBGE-PAISES_ISO2-v1.00-SNNFSe",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-a-municipio-ibge-paises-iso2-snnfse-v1.00-20251210.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "5d2616079f7bffbc12c81fdebe55e13d644c5bab8d61552959dc7695bcde988a": {
+      "titulo": "ANEXO_B-NBS2-LISTA_SERVICO_NACIONAL-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-b-nbs2-lista-servico-nacional-snnfse-v1.01-20260122.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "ec08bcfe220543b13720e360ebefd6c735ac9940465254cb45a42cfe3ec5d18f": {
+      "titulo": "ANEXO_C-INDOP_IBSCBS-SNNFSe-v1.01",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-c-indop-ibscbs-snnfse-v1.01.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "f235dbb30fff5e1efe7c16d0012eface73f7b3f31da0253057ebcefacc9503d3": {
+      "titulo": "ANEXO_III-CNC-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-iii-cnc-snnfse-v1.00-20251216.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "6515af6a46855b44bbab54bdaa39e2aaeeec2106d610036fe5ea7ba0515e5308": {
+      "titulo": "ANEXO_IV-ADN-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-iv-adn-snnfse-v1.00-20251216.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
+    },
+    "169def2e7e366cb51f98172f776a94d25473a88c0df894b0fac9a619b4da01e9": {
+      "titulo": "ANEXO_V-PAINEL_ADM_MUNICIPAL-SNNFSe-v1.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/documentacao-atual/anexo-v-painel-adm-municipal-snnfse-v1.00-20251216.xlsx/@@download/file",
+      "categoria": "NFS-e — Produção"
     }
   },
   "NFS-e — Homologação": {
@@ -6217,6 +6397,56 @@
     "443699f2893cbafb12332b532d5ee6c5113ea4ac45457d030c90c3f309480c3d": {
       "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261210",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261210.xlsx",
+      "categoria": "NFS-e — Homologação"
+    },
+    "9862d7f43cbc8542a6f7db186e64e98367147adb3241f6a811176adee9023cbc": {
+      "titulo": "Guia para Utilização do Módulo de Apuração Nacional",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/guia-utilizacao-do-man-v1-00-08abr2026.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "0e32884bbcfa9bf1f57d4a3ee292ae85f3e2f4f452e586d36b95b405995a05ac": {
+      "titulo": "Guia do Emissor Público Nacional Web (com formulário IBS/CBS) versão 1.4 20261124",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-guia-emissor-publico-nacional-web-snnfse-ern-v1-4-20261124.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "5b74f5d1fdd29c262fa785b0fd62aeef040c01921d5aa8677619c7d5dd683e3a": {
+      "titulo": "Guia do Painel Administrativo Municipal versão 1.4 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-guia-painel-administrativo-municipal-snnfse-v1-4-20261123.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "7274d8e403c46d1485fbc7feed223b1edfc4fb25e6ad9acb07d80ea79e4ef215": {
+      "titulo": "Manual dos Municípios API ADN versão 2.1 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-manual-municipios-apis-adn-snnfse-v2-1-20261123.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "270d3ca3356f371c084573493b9ee6ef9497bf392f1141b303bac4880ebb86cd": {
+      "titulo": "Manual dos Municípios API Emissor Público versão 1.2 20261123",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/prod-res-manual-municipios-emissor-publico-api-snnfse-v1-2-20261123.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "d3a51abc8bea6167859635f641363d472a58a06da4b49e82ef107558a694d8e9": {
+      "titulo": "Nota Técnica SE/CGNFS-e nº 009 v1.02",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-009-se-cgnfse-v1-02.pdf/@@display-file/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "92254fb255d4ecb81e16212a7b024ad6c97fed0250e6650a90e5aa619c54cab4": {
+      "titulo": "Anexo I SEFIN ADN DPS NFSe SNNFSe Produção Restrita versão 1.02 20261210",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_i-sefin_adn-dps_nfse-snnfse_prodrest-v1-02-20261210.xlsx/@@download/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "7ac2bca32de3f6a486970617ceccd0e200d53f40ec8d1ebb915fb9696635f942": {
+      "titulo": "Anexo II SEFIN ADN PEDREGEVT EVT SNNFSe Produção Restrita versão 1.02 20261208",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/anexo_ii-sefin_adn-pedregevt_evt-snnfse_prodrest-v1-02-20261208.xlsx/@@download/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "01a39bb384c5aadeff21d6f6a35fca6a71dca0649364e3a21898431e15db9a51": {
+      "titulo": "Anexo VII IndOp IBSCBS versão 1.03.00",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/anexovii-indop_ibscbs_v1-03-00-nt009.xlsx/@@download/file",
+      "categoria": "NFS-e — Homologação"
+    },
+    "6a19ad893d5d5183820717252e696bdb026de8a3854c1b9bfcdf6c8c3e48e62c": {
+      "titulo": "Esquemas XSD Produção Restrita 20261208",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/producao-restrita/esquemas-xsd-producao-restrita-20261208.zip/@@download/file",
       "categoria": "NFS-e — Homologação"
     }
   },
@@ -6324,6 +6554,21 @@
     "6c14b609dd45d103bd3b2fe6a58cd91e14777e22999757819177000a022b412d": {
       "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao",
+      "categoria": "Receita Federal — RTC"
+    },
+    "3343c4edd6dd9935ff9d716265ec2f5a169e028b3b2d3f9d9ee81588b3be367a": {
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "categoria": "Receita Federal — RTC"
+    },
+    "61635707292cb3b0be136c866396b65309fd20c782e13308f5fe8e2797c560fb": {
+      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs",
+      "categoria": "Receita Federal — RTC"
+    },
+    "1ee478ff5c3470e7308717ff47a7f0371780b88a13834e931439b12577a9a448": {
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
       "categoria": "Receita Federal — RTC"
     }
   },
