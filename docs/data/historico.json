@@ -637,5 +637,13 @@
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro",
     "categoria": "Receita Federal — RTC",
     "id": "58981ffb0a403e9b1fb60f49cdde6d4dcd1b156366a3a9178093050c61560b6c"
+  },
+  {
+    "data": "2026-12-17T13:50:48.048587+00:00",
+    "tipo": "novo",
+    "titulo": "Nota Técnica SE/CGNFS-e nº 008 versão 1.03.01 (15/12/2026)",
+    "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/rtc/nt-008-se-cgnfse-danfse-20261215-v-1-03-01.pdf/@@display-file/file",
+    "categoria": "NFS-e — RTC",
+    "id": "6b3f66899594b4fea1692c91b1daff1d7298d21191b3187eaf63d07411f5a327"
   }
 ]
