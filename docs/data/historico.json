@@ -731,5 +731,37 @@
     "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs",
     "categoria": "Receita Federal — RTC",
     "id": "20e97177aa7c73782bc794fbf272c2f38ecae83762ed7e8c644bbce1aecd6835"
+  },
+  {
+    "data": "2026-12-30T23:31:39.213139+00:00",
+    "tipo": "alterado",
+    "titulo": "Orientações e Perguntas e Respostas",
+    "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria",
+    "categoria": "Receita Federal — RTC",
+    "id": "3791617af9f2365d39e94e077c073a59a278ac65d2a47926977b20a951416aca"
+  },
+  {
+    "data": "2026-12-30T23:31:39.213139+00:00",
+    "tipo": "novo",
+    "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial",
+    "categoria": "Receita Federal — RTC",
+    "id": "946446849d3f90b4f81c6be5a083b8e4dac193344ca61731bac135289bc5d23d"
+  },
+  {
+    "data": "2026-12-30T23:31:39.213139+00:00",
+    "tipo": "novo",
+    "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+    "categoria": "Receita Federal — RTC",
+    "id": "cc302f859475589500c6b2c72eb4cc905ca9f3228e3992540f33d447a8cf08f3"
+  },
+  {
+    "data": "2026-12-30T23:31:39.213139+00:00",
+    "tipo": "novo",
+    "titulo": "Comunicado Conjunto RFB/CGIBS",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs",
+    "categoria": "Receita Federal — RTC",
+    "id": "80b812f20d787cb92584136c091e2e8de1d1da14e27987364bf12b4225c6884b"
   }
 ]
