@@ -5797,6 +5797,27 @@
       "categoria": "GitHub — calculadora-rtc-regime-regular",
       "data_publicacao": "2026-10-13",
       "id_origem": "2de09baa51accbc6f06f04d68819a9a19ebd9be2"
+    },
+    "ff5ac61d7cc3a6f74165a77c855739b4d454ae28": {
+      "titulo": "Merge pull request #43 from ReceitaFederal/release/calculadora-rtc-regime-regular_1_8_0",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular/commit/ff5ac61d7cc3a6f74165a77c855739b4d454ae28",
+      "categoria": "GitHub — calculadora-rtc-regime-regular",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "ff5ac61d7cc3a6f74165a77c855739b4d454ae28"
+    },
+    "949fb8883e9d2c67a1b7504fac020a9538aa2e2b": {
+      "titulo": "fix: ajuste na config do flyway",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular/commit/949fb8883e9d2c67a1b7504fac020a9538aa2e2b",
+      "categoria": "GitHub — calculadora-rtc-regime-regular",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "949fb8883e9d2c67a1b7504fac020a9538aa2e2b"
+    },
+    "a368210a521ab7e2a06282b24c1fe96dcd2e1bd5": {
+      "titulo": "release: calculadora-rtc-regime-regular 1.8.0",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular/commit/a368210a521ab7e2a06282b24c1fe96dcd2e1bd5",
+      "categoria": "GitHub — calculadora-rtc-regime-regular",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "a368210a521ab7e2a06282b24c1fe96dcd2e1bd5"
     }
   },
   "GitHub — calculadora-rtc-simples-nacional": {
@@ -5869,6 +5890,20 @@
       "categoria": "GitHub — calculadora-rtc-simples-nacional",
       "data_publicacao": "2026-10-13",
       "id_origem": "028f942984f2a128648581c9587ada3d2f7523cb"
+    },
+    "ad83b06e2672c45636124e3115974dcf5b39d3be": {
+      "titulo": "Merge pull request #16 from ReceitaFederal/release/calculadora-rtc-simples-nacional_1_0_3",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional/commit/ad83b06e2672c45636124e3115974dcf5b39d3be",
+      "categoria": "GitHub — calculadora-rtc-simples-nacional",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "ad83b06e2672c45636124e3115974dcf5b39d3be"
+    },
+    "8365ec7a93f205f9d6105beb84c1e843a16a1244": {
+      "titulo": "release: calculadora-rtc-simples-nacional 1.0.3",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional/commit/8365ec7a93f205f9d6105beb84c1e843a16a1244",
+      "categoria": "GitHub — calculadora-rtc-simples-nacional",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "8365ec7a93f205f9d6105beb84c1e843a16a1244"
     }
   },
   "GitHub — calculadora-rtc-gerador-danfse": {
@@ -5892,6 +5927,20 @@
       "categoria": "GitHub — calculadora-rtc-gerador-danfse",
       "data_publicacao": "2026-10-13",
       "id_origem": "56716f005a4ab3c0477890ad6eea91d49ab3097c"
+    },
+    "45ddf49e41b02cafbe351e81fa2e7407946e6253": {
+      "titulo": "Merge pull request #21 from ReceitaFederal/release/calculadora-rtc-gerador-danfse_1_0_1",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/commit/45ddf49e41b02cafbe351e81fa2e7407946e6253",
+      "categoria": "GitHub — calculadora-rtc-gerador-danfse",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "45ddf49e41b02cafbe351e81fa2e7407946e6253"
+    },
+    "b355a96ebcc5a78c5f4494a4bdf1fe8e6788b3ca": {
+      "titulo": "release: calculadora-rtc-gerador-danfse 1.0.1",
+      "url": "https://github.com/ReceitaFederal/calculadora-rtc-gerador-danfse/commit/b355a96ebcc5a78c5f4494a4bdf1fe8e6788b3ca",
+      "categoria": "GitHub — calculadora-rtc-gerador-danfse",
+      "data_publicacao": "2026-12-31",
+      "id_origem": "b355a96ebcc5a78c5f4494a4bdf1fe8e6788b3ca"
     }
   },
   "NFS-e — RTC": {
